@@ -2119,7 +2119,7 @@ def write_explorer(out,orders,clouds,context):
         warnings.append('일부 점수·방향 조합의 이미지가 생성되지 않았습니다. 표현 선택 메뉴는 사용할 수 있습니다.')
     payload=dict(defaultDirection=WORDCLOUD_DEFAULT_DIRECTION,
                  directions={k:v['label'] for k,v in wordcloud_angle_modes().items()},
-                 citationAlpha=CITATION_ALPHA,citationAsOf=CITATION_AS_OF,defaultVersion=RANKING_VERSION,papers=papers,terms=terms,clouds=clouds,width=WORDCLOUD_WIDTH,height=WORDCLOUD_HEIGHT,
+                 citationAlpha=CITATION_ALPHA,citationAsOf=CITATION_AS_OF,defaultVersion='citation_idf',papers=papers,terms=terms,clouds=clouds,width=WORDCLOUD_WIDTH,height=WORDCLOUD_HEIGHT,
                  source=', '.join(sorted({p['source'] for p in papers if p['source']})) or '업로드 파일',
                  weights=[TITLE_WEIGHT,ABSTRACT_WEIGHT,KEYWORD_WEIGHT],created=datetime.now().strftime('%Y-%m-%d'),
                  warnings=warnings)
