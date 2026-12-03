@@ -45,7 +45,7 @@
     "clinical trial", "randomized controlled trial", "longitudinal study",
     "primary outcome", "secondary outcome", "study population", "human patient",
     "case report", "systematic review", "risk factor",
-    "speech act", "(im)politeness"
+    "speech act", "(im)politeness", "( im)politeness"
   ],
   "WORDCLOUD_DEFAULT_DIRECTION": "horizontal",
   "WORDCLOUD_ANGLES": [
